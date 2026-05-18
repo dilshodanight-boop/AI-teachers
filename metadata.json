@@ -1,0 +1,8 @@
+{
+  "name": "Ochiq Ta'lim",
+  "description": "Sun'iy intellekt yordamida o'qituvchilar uchun zamonaviy ta'lim platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
